@@ -1,39 +1,38 @@
 -- =========================================================
 -- HYPRLAND CONFIGURATION
--- Main entry point
 -- =========================================================
 
 -- ---------------------------------------------------------
 -- HARDWARE
 -- ---------------------------------------------------------
 
-require("monitor")
-require("input")
+require("modules.monitor")
+require("modules.input")
 
 -- ---------------------------------------------------------
 -- ENVIRONMENT AND PERMISSIONS
 -- ---------------------------------------------------------
 
-require("environment")
-require("permission")
+require("modules.environment")
+require("modules.permission")
 
 -- ---------------------------------------------------------
 -- APPEARANCE AND LAYOUTS
 -- ---------------------------------------------------------
 
-require("appearance")
-require("layouts")
-require("workspaces")
+require("modules.appearance")
+require("modules.layouts")
+require("modules.workspaces")
 
 -- ---------------------------------------------------------
 -- APPLICATIONS
 -- ---------------------------------------------------------
 
-require("program")
-require("autostart")
+require("modules.program")
+require("modules.autostart")
 
 -- ---------------------------------------------------------
 -- KEYBINDINGS
 -- ---------------------------------------------------------
 
-require("keybinds")
+require("modules.keybinds")

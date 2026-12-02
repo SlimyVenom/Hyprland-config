@@ -6,9 +6,6 @@
 -- GENERAL APPEARANCE
 -- ---------------------------------------------------------
 
--- Reference:
--- https://wiki.hypr.land/Configuring/Basics/Variables/
-
 hl.config({
 	general = {
 		-- Gaps
@@ -31,8 +28,6 @@ hl.config({
 		resize_on_border = false,
 
 		-- Window tearing
-		-- See:
-		-- https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/
 		allow_tearing = false,
 
 		-- Default layout
@@ -81,9 +76,6 @@ hl.config({
 -- ---------------------------------------------------------
 -- ANIMATION CURVES
 -- ---------------------------------------------------------
-
--- Reference:
--- https://wiki.hypr.land/Configuring/Advanced-and-Cool/Animations/
 
 -- Bezier curves
 hl.curve("easeOutQuint", {
@@ -261,9 +253,6 @@ hl.animation({
 -- ---------------------------------------------------------
 -- OPTIONAL WORKSPACE RULES
 -- ---------------------------------------------------------
-
--- Reference:
--- https://wiki.hypr.land/Configuring/Basics/Workspace-Rules/
 
 -- Smart gaps / No gaps when only
 -- Uncomment these rules if you want to use them.
